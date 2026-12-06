@@ -8,7 +8,7 @@ from google.genai import types, errors
 
 # ================== CONFIG (edit these) ==================
 PROJECT_TITLE = "Ask Me Anything - AI Chatbot"
-COLLEGE_INFO = "College Project by Manoj Kumar H K, CSE Dept, SSCE"
+COLLEGE_INFO = "College Project by Shashank G B, CSE Dept, SSCE"
 MODEL = "gemini-3.1-flash-lite"
 MAX_MESSAGES_PER_VISITOR = 15      # free plan has daily limits, so keep this small
 MAX_FILE_MB = 10                   # per file

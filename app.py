@@ -33,7 +33,7 @@ EXAMPLES = [
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
-st.set_page_config(page_title=PROJECT_TITLE, page_icon="🤖", layout="centered")
+st.set_page_config(page_title=PROJECT_TITLE, page_icon="🤖", layout="wide")
 
 # ---- API key: from Streamlit secrets or environment variable (never shown to users)
 api_key = None
